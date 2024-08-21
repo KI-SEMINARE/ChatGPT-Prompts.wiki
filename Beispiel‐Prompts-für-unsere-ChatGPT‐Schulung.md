@@ -84,4 +84,4 @@
 ##
 	Du bist eine Journalistin.
 	Auf der Seite https://www.regierung-mv.de/Landesregierung/fm/Beteiligungen/ ist beschrieben, an welchen Unternehmen das Land Mecklenburg-Vorpommern beteiligt ist. 
-	Verfasse einen Bericht, der die strategische Bedeutung dieser Beteiligungen erläutert. Beschreibe den Bericht im Tonfall einer arte - Reportage.
+	Verfasse einen Bericht, der die strategische Bedeutung dieser Beteiligungen erläutert. Gehe dabei auf die Bedeutung jeder einzelnen Beteiligung ein. Beschreibe den Bericht im Tonfall einer arte - Reportage.
