@@ -80,3 +80,8 @@
 	Der Leiter der Kantine hat beschlossen, dass es an ungeraden Kalendertagen kein Fleisch mehr in der Landtagskantine gibt.
 	Verfasse eine E-Mail an alle Kollegen, die diese Änderung anprangert.
 	Verfasse die E-Mail im Stil von Mahatma Gandhi.
+
+##
+	Du bist eine Journalistin.
+	Auf der Seite https://www.regierung-mv.de/Landesregierung/fm/Beteiligungen/ ist beschrieben, an welchen Unternehmen das Land Mecklenburg-Vorpommern beteiligt ist. 
+	Verfasse einen Bericht, der die strategische Bedeutung dieser Beteiligungen erläutert. Beschreibe den Bericht im Tonfall einer arte - Reportage.
