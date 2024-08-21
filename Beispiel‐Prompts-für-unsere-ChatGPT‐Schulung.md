@@ -65,3 +65,6 @@
 	Liebe Claudia, ich muss dich dringend auf wiederkehrende Probleme mit der Cybersecurity-Software von Kobayashi aufmerksam machen. Die Software verlangsamt unsere Systeme erheblich. Zudem haben wir ständig Fehlalarme, die unnötig Ressourcen binden, und es gibt massive Kompatibilitätsprobleme mit unseren bestehenden Anwendungen. Der technische Support reagiert oft zu langsam und liefert keine zufriedenstellenden Lösungen. Diese Probleme gefährden die Sicherheit unserer Daten und beeinträchtigen unseren täglichen Betrieb massiv. Wir ärgern uns jetzt seit Wochen mit diesem Schrott rum. Bei vielen Kollegen liegen schon die Nerven blank.
 	
 	Reformuliere die E-Mail so, dass du sie an den Hersteller in Tokyo weiterleiten kannst. Beachte dabei, dass der Tonfall der E-Mail sehr wertschätzend sein muss. In Japan wird Höflichkeit sehr hoch geschätzt und ist ein integraler Bestandteil der Kultur. Die japanische Gesellschaft legt großen Wert auf Respekt, Bescheidenheit und Rücksichtnahme in der zwischenmenschlichen Kommunikation.
+
+#
+	Übersetze die E-Mail ins Japanische.
