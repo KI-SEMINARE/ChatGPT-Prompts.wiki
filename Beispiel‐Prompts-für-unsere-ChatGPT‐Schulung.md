@@ -66,5 +66,11 @@
 	
 	Reformuliere die E-Mail so, dass du sie an den Hersteller in Tokyo weiterleiten kannst. Beachte dabei, dass der Tonfall der E-Mail sehr wertschätzend sein muss. In Japan wird Höflichkeit sehr hoch geschätzt und ist ein integraler Bestandteil der Kultur. Die japanische Gesellschaft legt großen Wert auf Respekt, Bescheidenheit und Rücksichtnahme in der zwischenmenschlichen Kommunikation.
 
-#
+##
 	Übersetze die E-Mail ins Japanische.
+
+##
+	Du bist Mitglied des Landtags von Mecklenburg-Vorpommern.
+	Der Leiter der Kantine hat beschlossen, dass es an ungeraden Kalendertagen kein Fleisch mehr in der Landtagskantine gibt.
+	Verfasse eine E-Mail an alle Kollegen, die diese Änderung anprangert.
+	Verfasse die E-Mail im Stil von Hubert Aiwanger.
