@@ -41,7 +41,7 @@
 	Erkläre die Relativitätstheorie, so dass ein sechsjähriges Kind es versteht.
 
 ##
-	Formuliere diesen Text in leichter Sprache. 
+	Formuliere diesen Text in leichter Sprache: 
 	
 	Steuerpflichtige, die ihre Steuererklärung eigenständig erstellen, haben noch etwa zwei Wochen Zeit, die Einkommensteuererklärungen für das Steuerjahr 2023 anzufertigen. Regulär endet die Frist zur Abgabe am 31. Juli des Folgejahres. Aufgrund der pandemiebedingten Ausnahmesituation wurde die Abgabefrist jedoch verlängert.
 	Wer zur Abgabe der Steuererklärung für das Jahr 2023 verpflichtet ist und keine Unterstützung durch Angehörige der steuerberatenden Berufe oder Lohnsteuerhilfevereine in Anspruch nimmt, muss seine Erklärung spätestens am 2. September 2024 einreichen. Zwar endet die Frist offiziell am 31. August 2024, jedoch fällt dieser Tag auf einen Samstag, wodurch sich die Frist bis zum darauffolgenden Montag verlängert.
