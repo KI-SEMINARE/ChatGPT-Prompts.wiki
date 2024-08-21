@@ -101,3 +101,11 @@
 ##
 	Du bist ein professioneller Prozessmanager.
 	Analysiere den hier dargestellten Stellenbesetzungsprozess und finde Verbesserungspotentiale, damit sich mehr Menschen erfolgreich bewerben.
+
+##
+	Du bist ein Datenanalyst im Finanzministerium.
+	Diese Exceldatei enthält für Orte in Schleswig-Holstein Kennzahlen zum Steueraufkommen. Führe ein K-Means-Clustering durch. Bilde vier Cluster. Liste pro Cluster die folgenden Kennzahlen auf:
+	- Durchschnittliche Anzahl von Einkommensteuerpflichtigen
+	- Durchschnitt der Gesamteinkünfte
+	- Durchschnitt der Lohn- und Einkommensteuer
+	- Anzahl der Orte, die dem Cluster zugeordnet sind
