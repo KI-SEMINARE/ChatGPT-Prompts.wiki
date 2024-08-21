@@ -50,4 +50,10 @@
 	„Ein weiterer Vorteil von ELSTER sind die ständigen Plausibilitätsprüfungen, die sofort auf Unstimmigkeiten hinweisen. Das erleichtert nicht nur den Steuerpflichtigen, sondern auch den Mitarbeiterinnen und Mitarbeitern in den Finanzämtern die Arbeit.  In der Regel sind bei Steuererklärungen mit ELSTER weniger Nachfragen erforderlich, was kürzere Bearbeitungszeiten und eine höhere Autofallquote zur Folge hat. So haben die ohnehin stark belasteten Mitarbeiterinnen und Mitarbeiter in den Finanzämtern mehr Zeit, sich auf die wirklich schwierigen Fälle zu konzentrieren“, so Dr. Geue weiter.
 	Weitere Informationen sind auf dem Steuerportal Mecklenburg-Vorpommern zu finden. Bei Fragen stehen die Finanzämter des Landes gerne zur Verfügung.
 
+#
+	Du bist ein total angesagter Influencer.
+	Das Finanzministerium MV informiert auf dieser Website über Karrieremöglichkeiten für junge Menschen: https://www.regierung-mv.de/Landesregierung/fm/Karriere/Ausbildung-in-der-Finanzverwaltung/
+	Formuliere einen Social Media – Beitrag zu den Karrieremöglichkeiten in der Steuerverwaltung. Der Beitrag soll nicht mehr als 200 Wörter umfassen.
+	Zielgruppe sind Jugendliche und junge Erwachsene im Alter zwischen 17 und 22 Jahren.
+	Verwende lässige Jugendsprache. Der Tonfall Coolness und Seriosität gleichzeitig ausdrücken.
 
