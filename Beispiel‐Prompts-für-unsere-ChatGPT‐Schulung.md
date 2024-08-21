@@ -88,3 +88,6 @@
 
 ##
 	Wie viele Stellen gibt es in den staatlichen Bau- und Liegenschaftsämtern im Jahr 2024?
+
+##
+	A young woman sitting on a table looking into the distance. Positive mood, high energy. White background. Numbers and blue prints flowing around her.
