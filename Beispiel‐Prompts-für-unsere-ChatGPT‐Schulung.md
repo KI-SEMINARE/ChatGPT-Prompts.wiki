@@ -19,8 +19,8 @@
 	Finde zehn verrückte Ideen, damit das Finanzministerium MV dem Fachkräftemangel entgegenwirken kann. 
  
 ##
-		Fasse anhand der PDF-Datei die Anforderungen an Hochrisiko-KI-Systeme tabellarisch zusammen.
-		Erstelle für jeden relevanten Artikel des Gesetzes eine Tabellenzeile nach diesem Muster:
-		|Artikel|Titel|Beschreibung|
-		|Artikel 6|Einstufungsvorschriften für Hochrisiko-KI-Systeme|Ein KI-System gilt als Hochrisikosystem, wenn es in einem Produkt eingesetzt wird, für welches es bereits einschlägige EU-Rechts
+	Fasse anhand der PDF-Datei die Anforderungen an Hochrisiko-KI-Systeme tabellarisch zusammen.
+	Erstelle für jeden relevanten Artikel des Gesetzes eine Tabellenzeile nach diesem Muster:
+	|Artikel|Titel|Beschreibung|
+	|Artikel 6|Einstufungsvorschriften für Hochrisiko-KI-Systeme|Ein KI-System gilt als Hochrisikosystem, wenn es in einem Produkt eingesetzt wird, für welches es bereits einschlägige EU-Rechts
 
