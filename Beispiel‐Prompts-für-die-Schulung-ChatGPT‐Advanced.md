@@ -1,12 +1,4 @@
 ##
-	Wer im Finanzministerium MV ist für die staatlichen Bau- und Liegenschaftsämter zuständig?
-	Berücksichtige bei deiner Antwort die Angaben auf dieser Website: 
-	https://www.regierung-mv.de/Landesregierung/fm/Staatshochbau/
-
-##
-	Erkläre, was ein SEPA-Targettag ist.
-
-##
 	Das hier hochgeladene Schreiben beschreibt die steuerliche Behandlung der Reisekosten von Arbeitnehmern. 
 	Einem Kollegen wurde während einer Dienstreise ein Anzug aus dem Dienstwagen gestohlen. 
 	Kann er gemäß dem hochgeladenen Dokument den Verlust steuerlich geltend machen? 
@@ -18,6 +10,9 @@
 	
 	Finde zehn verrückte Ideen, damit das Finanzministerium MV dem Fachkräftemangel entgegenwirken kann. 
  
+##
+	Analysiere dieses Dokument. Es handelt sich um Lizenzbedingungen für Microsoft Excel. Gibt es Anhaltspunkte dafür, dass Microsoft mit Excel erstellte Dokumenten an seine eigenenen Rechenzentren überträgt und dort gegebenenfalls speichert? Liste die relevanten Abschnitte auf.
+
 ##
 	Fasse anhand der PDF-Datei die Anforderungen an Hochrisiko-KI-Systeme tabellarisch zusammen.
 	Erstelle für jeden relevanten Artikel des Gesetzes eine Tabellenzeile nach diesem Muster:
