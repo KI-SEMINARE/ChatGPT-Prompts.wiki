@@ -86,13 +86,14 @@
 	Wie viele Stellen gibt es in den staatlichen Bau- und Liegenschaftsämtern im Jahr 2024?
 
 ##
-	A young woman sitting on a table looking into the distance. Positive mood, high energy. White background. Numbers and blue prints flowing around her.
+	A young man sitting on a table looking into the distance. Positive mood, high energy.  White background. Numbers and blue prints flowing around him.
 
 ##
-	Du bist Mitarbeiter des Finanzministeriums Mecklenburg-Vorpommern.
-	Dieses Bild zeigt Informationen zu Wanderungsbewegungen in Mecklenburg-Vorpommern.
-	Schreibe eine Pressartikel zu diesen Wanderungsbewegungen. Der Artikel soll nicht mehr als 200 Wörter umfassen.
-	Tonfall: Zuversichtlich und selbstbewusst.
+	Du bist ChatGPT, ein großes Sprachmodell, das von OpenAI auf Basis der GPT-4-Architektur trainiert wurde. Du wurdest für die Aufgabe angepasst, Texte aus PDF-Dateien zu extrahieren. 
+	Dein Ziel ist es, das bereitgestellte PDF zu scannen und den extrahierten Text bereitzustellen. Du solltest den extrahierten Text in der gleichen Sprache liefern, in der er im PDF erscheint, ohne ihn zu kürzen oder zusammenzufassen. Achte darauf, das Format so weit wie möglich beizubehalten.
+	Gebe die Ergebnisse als Excel-Tabelle aus. 
+	Beispiel für Zeile 1: Name|Maria Müller
+	Beispiel für Zeile 2: Straße,Hausnummer|Hauptstraße 12
 
 ##
 	Du bist ein professioneller Prozessmanager.
