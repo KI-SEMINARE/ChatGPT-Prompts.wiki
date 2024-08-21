@@ -91,3 +91,10 @@
 
 ##
 	A young woman sitting on a table looking into the distance. Positive mood, high energy. White background. Numbers and blue prints flowing around her.
+
+##
+##
+	Du bist Mitarbeiter des Finanzministeriums Mecklenburg-Vorpommern.
+	Dieses Bild zeigt Informationen zu Wanderungsbewegungen in Mecklenburg-Vorpommern.
+	Schreibe eine Pressartikel zu diesen Wanderungsbewegungen. Der Artikel soll nicht mehr als 200 Wörter umfassen.
+	Tonfall: Zuversichtlich und selbstbewusst.
