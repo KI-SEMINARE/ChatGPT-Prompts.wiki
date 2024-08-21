@@ -31,5 +31,13 @@
 	Gebe den Namen des steuerlichen Themas aus, zu dem dieser Forumsbeitag gehört.
 	Beispiele für mögliche steuerlichen Themen: Werbungskosten, Kapitalertragsteuer, Einkommensteuer, Abschreibung (AfA), Elterngeld und Steuerklasse, Verlustvortrag, Grundsteuer, Freistellungsauftrag, Erbschaftsteuer, etc
 
+##
+	Erkläre die Relativitätstheorie
+
+##
+	Erkläre die Relativitätstheorie. Gehe davon aus, dass der Adressat umfangreiche mathematische Kenntnisse besitzt und mit den newtonschen Gesetzen vertraut ist.
+
+##
+	Erkläre die Relativitätstheorie, so dass ein sechsjähriges Kind es versteht.
 
 
