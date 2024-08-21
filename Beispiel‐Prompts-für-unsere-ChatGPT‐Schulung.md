@@ -6,3 +6,10 @@
 ##
 	Erkläre, was ein SEPA-Targettag ist.
 
+##
+	Das hier hochgeladene Schreiben beschreibt die steuerliche Behandlung der Reisekosten von Arbeitnehmern. 
+	Einem Kollegen wurde während einer Dienstreise ein Anzug aus dem Dienstwagen gestohlen. 
+	Kann er gemäß dem hochgeladenen Dokument den Verlust steuerlich geltend machen? 
+	In welchem Kapitel des Dokuments findet sich die ausschlaggebende Passage? 
+
+
