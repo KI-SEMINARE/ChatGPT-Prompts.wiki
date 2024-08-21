@@ -74,3 +74,9 @@
 	Der Leiter der Kantine hat beschlossen, dass es an ungeraden Kalendertagen kein Fleisch mehr in der Landtagskantine gibt.
 	Verfasse eine E-Mail an alle Kollegen, die diese Änderung anprangert.
 	Verfasse die E-Mail im Stil von Hubert Aiwanger.
+
+##
+	Du bist Mitglied des Landtags von Mecklenburg-Vorpommern.
+	Der Leiter der Kantine hat beschlossen, dass es an ungeraden Kalendertagen kein Fleisch mehr in der Landtagskantine gibt.
+	Verfasse eine E-Mail an alle Kollegen, die diese Änderung anprangert.
+	Verfasse die E-Mail im Stil von Mahatma Gandhi.
