@@ -1,10 +1,16 @@
 ##
-	Wer im Finanzministerium MV ist für die staatlichen Bau- und Liegenschaftsämter zuständig?
-	Berücksichtige bei deiner Antwort die Angaben auf dieser Website: 
-	https://www.regierung-mv.de/Landesregierung/fm/Staatshochbau/
+	In welchem Land liegt Klagenfurt?
 
 ##
-	Erkläre, was ein SEPA-Targettag ist.
+    Fasse den hier hochgeladenen Lebenslauf zusammen. Extrahiere folgende Informationen und Liste Sie in knappen Stichpunkten auf. Deine Antwort soll nicht länger als 200 Wörter sein: 
+    - Vorname und Nachname
+    - Geburtsdatum
+    - Wesentliche Stationen im Lebenslauf
+    - Wesentliche Projekterfahrung
+    - Kenntnisse von Programmiersprachen
+    - Lücken im Lebenslauf ohne Tätigkeitsnachweis
+    - Kurze Gesamtbewertung, ob der Bewerber als Full-Stack-Software-Entwickler geeignet ist
+
 
 ##
 	Das hier hochgeladene Schreiben beschreibt die steuerliche Behandlung der Reisekosten von Arbeitnehmern. 
